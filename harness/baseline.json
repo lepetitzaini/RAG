@@ -1,0 +1,16 @@
+{
+  "doc_qa": {
+    "quality": 0.6424,
+    "median_normalized_s": 2.176,
+    "mean_total_tokens": 708.22,
+    "ref_calib_seconds": 5.743,
+    "hardware": "Darwin arm64, Apple M1 Pro, 16 GB RAM"
+  },
+  "sql_qa": {
+    "quality": 0.52,
+    "median_normalized_s": 2.117,
+    "mean_total_tokens": 686.41,
+    "ref_calib_seconds": 5.743,
+    "hardware": "Darwin arm64, Apple M1 Pro, 16 GB RAM"
+  }
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.cache/
+.venv/
+.DS_Store
+# results are committed only inside submissions/<team>/results
+baselines/*/results/
